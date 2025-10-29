@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "kayla_etl_test_bt"
+version = "0.1.0"
+description = "Testing the ETL template"
+authors = ["ONS-Innovation"]
+license = "MIT"
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pandas = "^2.3.1"
+
+[tool.poetry.group.dev.dependencies]
+bandit = "^1.8.6"
+pytest = "^8.4.1"
+pytest-xdist = "^3.8.0"
+ruff = "^0.12.7"
+pytest-cov = "^6.2.1"
